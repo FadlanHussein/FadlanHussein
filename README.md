@@ -1,44 +1,46 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:2f6fed&height=180&section=header&text=Fadlan%20Hussein&fontColor=ffffff&fontSize=46&fontAlignY=36" width="100%" alt="Fadlan Hussein" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7f5af0,50:2f6fed,100:2cb67d&height=260&section=header&text=Fadlan%20Hussein%20Al%20Utsman&fontColor=ffffff&fontSize=42&fontAlignY=36&animation=fadeIn&desc=HR%20Analyst%20%26%20HRIS&descSize=18&descAlignY=55" width="100%" alt="Fadlan Hussein Al Utsman" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=2F6FED&center=true&vCenter=true&width=600&lines=HR+Analyst+%26+HRIS;Building+internal+HR+tools;HR+%C3%97+Data+%C3%97+Technology" alt="HR Analyst & HRIS" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=7F5AF0&center=true&vCenter=true&width=700&lines=Turning+HR+processes+into+digital+tools;People+Analytics+%C2%B7+HRIS+%C2%B7+Recruitment+Systems;Just+learn%2C+kill+boring+%F0%9F%9A%80" alt="What I do" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/fadlanhussein)
-[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://portofolio-fadlan.vercel.app)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:husseinfadlan16@gmail.com)
+**[LinkedIn](https://linkedin.com/in/fadlanhussein)** &nbsp;✦&nbsp; **[Portfolio](https://portofolio-fadlan.vercel.app)** &nbsp;✦&nbsp; **[Email](mailto:husseinfadlan16@gmail.com)**
 
 </div>
 
-## 👋 About Me
+## ✨ About Me
 
-HR Analyst & HRIS at **Busana Apparel Group**, with an engineering background. I turn HR processes into simple digital tools and data into decisions.
+HR Analyst & HRIS at **Busana Apparel Group**, with an engineering background. I sit where people, data, and technology meet.
 
-- 🔭 Focus: HRIS, recruitment systems, people analytics
-- 🌱 Motto: *Just learn, kill boring*
-
-## 🛠️ Tech Stack
+## 🧰 Toolbox
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,php,laravel,html,css,react,nextjs,tailwind,vercel,git&perline=10" alt="Python, PHP, Laravel, HTML, CSS, React, Next.js, Tailwind, Vercel, Git" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/python/python-original.svg" height="46" alt="Python" title="Python" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/php/php-original.svg" height="46" alt="PHP" title="PHP" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/laravel/laravel-original.svg" height="46" alt="Laravel" title="Laravel" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/html5/html5-original.svg" height="46" alt="HTML5" title="HTML5" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/css3/css3-original.svg" height="46" alt="CSS3" title="CSS3" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/react/react-original.svg" height="46" alt="React" title="React" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/tailwindcss/tailwindcss-original.svg" height="46" alt="Tailwind CSS" title="Tailwind CSS" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/git/git-original.svg" height="46" alt="Git" title="Git" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/nextdotjs/888888" height="46" alt="Next.js" title="Next.js" />
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square)
-![Apps Script](https://img.shields.io/badge/Apps_Script-4285F4?style=flat-square&logo=googleappsscript&logoColor=white)
-![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white)
+<br/>
+
+*Power BI · Tableau · Apps Script · Google Sheets · Vercel*
 
 </div>
 
-## 📊 GitHub Stats
+## 🌊 My Coding Journey
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=FadlanHussein&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&hide=stars,prs,contribs,issues" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FadlanHussein&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=FadlanHussein&bg_color=00000000&color=7f5af0&line=2f6fed&point=2cb67d&area=true&area_color=2f6fed&hide_border=true" width="100%" alt="Contribution activity" />
 
-<img src="https://streak-stats.demolab.com?user=FadlanHussein&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img height="190" src="https://streak-stats.demolab.com?user=FadlanHussein&background=00000000&hide_border=true&ring=7F5AF0&fire=2CB67D&currStreakNum=2F6FED&sideNums=2F6FED&currStreakLabel=7F5AF0&sideLabels=7F5AF0&dates=888888&stroke=00000000" alt="GitHub streak" />
+<img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FadlanHussein&layout=donut&hide_border=true&bg_color=00000000&title_color=7F5AF0&text_color=888888" alt="Top languages" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2f6fed,100:1a1b27&height=100&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7f5af0,50:2f6fed,100:2cb67d&height=140&section=footer" width="100%" alt="" />
