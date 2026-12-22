@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260">
+<g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle" fill="#fff" font-size="16">
+<g><circle cx="114" cy="142" r="105" fill="#3572A5"/><text x="114" y="142" font-size="34" font-weight="700">50.9%</text><text x="114" y="174" font-size="22">Python</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="4s" repeatCount="indefinite"/></g>
+<g><circle cx="299" cy="118" r="66" fill="#f7523f"/><text x="299" y="118" font-size="22" font-weight="700">12.2%</text><text x="299" y="142">Blade</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="4.5s" repeatCount="indefinite"/></g>
+<g><circle cx="443" cy="142" r="64" fill="#e34c26"/><text x="443" y="142" font-size="22" font-weight="700">11.4%</text><text x="443" y="166">HTML</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="5s" repeatCount="indefinite"/></g>
+<g><circle cx="583" cy="118" r="62" fill="#663399"/><text x="583" y="118" font-size="22" font-weight="700">10.9%</text><text x="583" y="142">CSS</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="5.5s" repeatCount="indefinite"/></g>
+<g><circle cx="714" cy="142" r="55" fill="#4F5D95"/><text x="714" y="142" font-size="22" font-weight="700">7.5%</text><text x="714" y="166">PHP</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="6s" repeatCount="indefinite"/></g>
+<g fill="#1f2328"><circle cx="837" cy="118" r="54" fill="#f1e05a"/><text x="837" y="118" font-size="22" font-weight="700">7.1%</text><text x="837" y="142">JavaScript</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="6.5s" repeatCount="indefinite"/></g>
+</g>
+</svg>
