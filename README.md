@@ -4,7 +4,7 @@
 
 ### Bridging people and technology:<br/>turning HR data into clearer decisions, and manual processes into systems that work.
 
-**[LinkedIn](https://linkedin.com/in/fadlanhussein)** &nbsp;✦&nbsp; **[Portfolio](https://portofolio-fadlan.vercel.app)** &nbsp;✦&nbsp; **[Email](mailto:husseinfadlan16@gmail.com)**
+**[LinkedIn](https://linkedin.com/in/fadlanhussein)** ✦ **[Portfolio](https://portofolio-fadlan.vercel.app)** ✦ **[Email](mailto:husseinfadlan16@gmail.com)**
 
 </div>
 
@@ -14,26 +14,15 @@ HR Analyst & HRIS at **Busana Apparel Group**, with an engineering background. I
 
 ## 🧭 What I Work With
 
-<div align="center">
-
-**PEOPLE**<br/>
-HRIS &nbsp;·&nbsp; Recruitment Systems &nbsp;·&nbsp; People Analytics
-
-**DATA**<br/>
-Python &nbsp;·&nbsp; Power BI &nbsp;·&nbsp; Tableau &nbsp;·&nbsp; Google Sheets
-
-**BUILD**<br/>
-Next.js &nbsp;·&nbsp; React &nbsp;·&nbsp; Laravel &nbsp;·&nbsp; PHP &nbsp;·&nbsp; Tailwind CSS &nbsp;·&nbsp; Apps Script &nbsp;·&nbsp; Vercel
-
-</div>
+<img src="./work.svg" width="100%" alt="People, Data, Build" />
 
 ## 🌊 My Coding Activity
 
 <div align="center">
 
 <img height="190" src="https://streak-stats.demolab.com?user=FadlanHussein&background=00000000&hide_border=true&ring=7F5AF0&fire=2CB67D&currStreakNum=2F6FED&sideNums=2F6FED&currStreakLabel=7F5AF0&sideLabels=7F5AF0&dates=888888&stroke=00000000" alt="GitHub streak" />
-<br/><br/>
-<img width="520" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FadlanHussein&layout=compact&card_width=380&hide_border=true&bg_color=00000000&title_color=7F5AF0&text_color=6e7781" alt="Top languages" />
+
+<img src="./languages.svg" width="100%" alt="Most used languages" />
 
 </div>
 
