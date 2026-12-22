@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 290">
+<defs>
+<linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#7f5af0"/></linearGradient>
+<linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#2f6fed"/></linearGradient>
+<linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5eead4"/><stop offset="1" stop-color="#16a085"/></linearGradient>
+</defs>
+<g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+<path d="M150 90Q300 20 450 90T750 90" fill="none" stroke="#8b949e" stroke-width="2" stroke-dasharray="4 8"><animate attributeName="stroke-dashoffset" from="24" to="0" dur="1s" repeatCount="indefinite"/></path>
+<g><circle cx="150" cy="90" r="60" fill="url(#a)"/><text x="150" y="97" font-size="20" font-weight="700" fill="#fff">PEOPLE</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="4s" repeatCount="indefinite"/></g>
+<g><circle cx="450" cy="90" r="60" fill="url(#b)"/><text x="450" y="97" font-size="20" font-weight="700" fill="#fff">DATA</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="4.5s" repeatCount="indefinite"/></g>
+<g><circle cx="750" cy="90" r="60" fill="url(#c)"/><text x="750" y="97" font-size="20" font-weight="700" fill="#fff">BUILD</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="5s" repeatCount="indefinite"/></g>
+<g font-size="19" font-weight="600" fill="#768390">
+<text x="150" y="200">HRIS</text><text x="150" y="230">Recruitment Systems</text><text x="150" y="260">People Analytics</text>
+<text x="450" y="200">Python · Power BI</text><text x="450" y="230">Tableau</text><text x="450" y="260">Google Sheets</text>
+<text x="750" y="200">Next.js · React · Tailwind</text><text x="750" y="230">Laravel · PHP</text><text x="750" y="260">Apps Script · Vercel</text>
+</g>
+</g>
+</svg>
