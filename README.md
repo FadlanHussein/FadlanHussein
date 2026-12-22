@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7f5af0,50:2f6fed,100:2cb67d&height=260&section=header&text=Fadlan%20Hussein%20Al%20Utsman&fontColor=ffffff&fontSize=42&fontAlignY=36&animation=fadeIn&desc=HR%20Analyst%20%26%20HRIS&descSize=18&descAlignY=55" width="100%" alt="Fadlan Hussein Al Utsman" />
+<img src="./header.svg" width="100%" alt="Fadlan Hussein Al Utsman" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=7F5AF0&center=true&vCenter=true&width=700&lines=Turning+HR+processes+into+digital+tools;People+Analytics+%C2%B7+HRIS+%C2%B7+Recruitment+Systems;Just+learn%2C+kill+boring+%F0%9F%9A%80" alt="What I do" />
 
@@ -35,8 +35,6 @@ HR Analyst & HRIS at **Busana Apparel Group**, with an engineering background. I
 ## 🌊 My Coding Journey
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=FadlanHussein&bg_color=00000000&color=7f5af0&line=2f6fed&point=2cb67d&area=true&area_color=2f6fed&hide_border=true" width="100%" alt="Contribution activity" />
 
 <img height="190" src="https://streak-stats.demolab.com?user=FadlanHussein&background=00000000&hide_border=true&ring=7F5AF0&fire=2CB67D&currStreakNum=2F6FED&sideNums=2F6FED&currStreakLabel=7F5AF0&sideLabels=7F5AF0&dates=888888&stroke=00000000" alt="GitHub streak" />
 <img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FadlanHussein&layout=donut&hide_border=true&bg_color=00000000&title_color=7F5AF0&text_color=888888" alt="Top languages" />
