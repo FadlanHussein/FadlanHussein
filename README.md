@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="./header.svg" width="100%" alt="Fadlan Hussein Al Utsman" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7f5af0,50:2f6fed,100:2cb67d&height=220&section=header&text=Fadlan%20Hussein%20Al%20Utsman&fontColor=ffffff&fontSize=40" width="100%" alt="Fadlan Hussein Al Utsman" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=7F5AF0&center=true&vCenter=true&width=700&lines=Turning+HR+processes+into+digital+tools;People+Analytics+%C2%B7+HRIS+%C2%B7+Recruitment+Systems;Just+learn%2C+kill+boring+%F0%9F%9A%80" alt="What I do" />
+### Bridging people and technology:<br/>turning HR data into clearer decisions, and manual processes into systems that work.
 
 **[LinkedIn](https://linkedin.com/in/fadlanhussein)** &nbsp;✦&nbsp; **[Portfolio](https://portofolio-fadlan.vercel.app)** &nbsp;✦&nbsp; **[Email](mailto:husseinfadlan16@gmail.com)**
 
@@ -12,32 +12,28 @@
 
 HR Analyst & HRIS at **Busana Apparel Group**, with an engineering background. I sit where people, data, and technology meet.
 
-## 🧰 Toolbox
+## 🧭 What I Work With
 
 <div align="center">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/python/python-original.svg" height="46" alt="Python" title="Python" />&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/php/php-original.svg" height="46" alt="PHP" title="PHP" />&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/laravel/laravel-original.svg" height="46" alt="Laravel" title="Laravel" />&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/html5/html5-original.svg" height="46" alt="HTML5" title="HTML5" />&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/css3/css3-original.svg" height="46" alt="CSS3" title="CSS3" />&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/react/react-original.svg" height="46" alt="React" title="React" />&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/tailwindcss/tailwindcss-original.svg" height="46" alt="Tailwind CSS" title="Tailwind CSS" />&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/git/git-original.svg" height="46" alt="Git" title="Git" />&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/nextdotjs/888888" height="46" alt="Next.js" title="Next.js" />
+**PEOPLE**<br/>
+HRIS &nbsp;·&nbsp; Recruitment Systems &nbsp;·&nbsp; People Analytics
 
-<br/>
+**DATA**<br/>
+Python &nbsp;·&nbsp; Power BI &nbsp;·&nbsp; Tableau &nbsp;·&nbsp; Google Sheets
 
-*Power BI · Tableau · Apps Script · Google Sheets · Vercel*
+**BUILD**<br/>
+Next.js &nbsp;·&nbsp; React &nbsp;·&nbsp; Laravel &nbsp;·&nbsp; PHP &nbsp;·&nbsp; Tailwind CSS &nbsp;·&nbsp; Apps Script &nbsp;·&nbsp; Vercel
 
 </div>
 
-## 🌊 My Coding Journey
+## 🌊 My Coding Activity
 
 <div align="center">
 
 <img height="190" src="https://streak-stats.demolab.com?user=FadlanHussein&background=00000000&hide_border=true&ring=7F5AF0&fire=2CB67D&currStreakNum=2F6FED&sideNums=2F6FED&currStreakLabel=7F5AF0&sideLabels=7F5AF0&dates=888888&stroke=00000000" alt="GitHub streak" />
-<img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FadlanHussein&layout=donut&hide_border=true&bg_color=00000000&title_color=7F5AF0&text_color=888888" alt="Top languages" />
+<br/><br/>
+<img width="520" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FadlanHussein&layout=compact&card_width=380&hide_border=true&bg_color=00000000&title_color=7F5AF0&text_color=6e7781" alt="Top languages" />
 
 </div>
 
