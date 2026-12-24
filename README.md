@@ -14,7 +14,7 @@ HR Analyst & HRIS at **Busana Apparel Group**, with an engineering background. I
 
 ## 🧭 What I Work With
 
-<img src="./work.svg" width="100%" alt="People, Data, Build" />
+<img src="./new_work.svg" width="100%" alt="People, Data, Build" />
 
 ## 🌊 My Coding Activity
 
@@ -22,7 +22,7 @@ HR Analyst & HRIS at **Busana Apparel Group**, with an engineering background. I
 
 <img height="190" src="https://streak-stats.demolab.com?user=FadlanHussein&background=00000000&hide_border=true&ring=7F5AF0&fire=2CB67D&currStreakNum=2F6FED&sideNums=2F6FED&currStreakLabel=7F5AF0&sideLabels=7F5AF0&dates=888888&stroke=00000000" alt="GitHub streak" />
 
-<img src="./languages.svg" width="100%" alt="Most used languages" />
+<img src="./New_languages.svg" width="100%" alt="Most used languages" />
 
 </div>
 
