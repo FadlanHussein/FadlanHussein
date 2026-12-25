@@ -1,0 +1,65 @@
+name: Update language stats
+
+on:
+  schedule:
+    - cron: "17 18 * * *"   # setiap hari sekitar 01.17 WIB
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate SVG
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          from collections import Counter
+
+          USER = "FadlanHussein"
+          SKIP = {"Jupyter Notebook"}  # ukuran file notebook bikin persentase timpang
+          COLORS = {"Python": "#3572A5", "Blade": "#F7523F", "HTML": "#E34C26", "CSS": "#663399",
+                    "PHP": "#4F5D95", "JavaScript": "#F1E05A", "TypeScript": "#3178C6"}
+
+          def get(url):
+              headers = {"Authorization": "Bearer " + os.environ["GH_TOKEN"]} if os.environ.get("GH_TOKEN") else {}
+              with urllib.request.urlopen(urllib.request.Request(url, headers=headers)) as r:
+                  return json.load(r)
+
+          total, page = Counter(), 1
+          while repos := get(f"https://api.github.com/users/{USER}/repos?per_page=100&page={page}"):
+              for repo in repos:
+                  if not repo["fork"]:
+                      total.update(get(repo["languages_url"]))
+              page += 1
+
+          top = [(k, v) for k, v in total.most_common() if k not in SKIP][:6]
+          assert top, "Tidak ada data bahasa"
+          s = sum(v for _, v in top)
+
+          radii = [max(36, min(90, 130 * (v / s) ** 0.5)) for _, v in top]
+          width = sum(2 * r for r in radii) + 12 * (len(top) + 1)
+          x, out = 12, []
+          for i, ((name, v), r) in enumerate(zip(top, radii)):
+              cx, cy = x + r, 100 + (-8 if i % 2 else 8)
+              fg = "#222" if name == "JavaScript" else "#fff"
+              out.append(f'<circle cx="{cx:.0f}" cy="{cy}" r="{r:.0f}" fill="{COLORS.get(name, "#6e7781")}"/>'
+                         f'<g fill="{fg}" text-anchor="middle" font-family="Segoe UI,sans-serif">'
+                         f'<text x="{cx:.0f}" y="{cy}" font-size="{max(15, r / 3):.0f}" font-weight="700">{v / s:.1%}</text>'
+                         f'<text x="{cx:.0f}" y="{cy + 20}" font-size="{max(11, r / 5):.0f}">{name}</text></g>')
+              x += 2 * r + 12
+          with open("New_languages.svg", "w") as f:
+              f.write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width:.0f} 200">{"".join(out)}</svg>')
+          print(top)
+          PY
+      - name: Commit kalau berubah
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add New_languages.svg
+          git diff --cached --quiet || (git commit -m "Update language stats" && git push)
